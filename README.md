@@ -1,6 +1,6 @@
 # Horse Training Management API
 
-!\[CI](https://github.com/guavabyte/horse-training/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/guavabyte/horse-training/actions/workflows/ci.yml/badge.svg)
 
 A REST API for running a horse training business: tracking clients, the horses in training, each training stay (with its billing terms), and the daily training sessions logged during a stay.
 
