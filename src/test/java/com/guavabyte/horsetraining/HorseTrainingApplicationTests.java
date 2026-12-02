@@ -1,13 +1,11 @@
 package com.guavabyte.horsetraining;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
-class HorseTrainingApplicationTests {
+class HorseTrainingApplicationTests extends IntegrationTestBase {
 
-	@Test
-	void contextLoads() {
-	}
+    @Test
+    void contextLoads() {
+    }
 
 }
